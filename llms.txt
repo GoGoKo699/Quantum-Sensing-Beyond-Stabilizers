@@ -1,0 +1,16 @@
+# Quantum sensing beyond stabilizers
+
+A common phase acts once on every sensor. A known family of masks erases exactly one of the two sensors at each address immediately after exposure. Only then are lost positions announced.
+
+## Routes
+
+- [Result](README.md) and [scope](science/model.md) define local information, global periodic risk, mask order and probe classes.
+- [Proof map](science/README.md) separates the construction from the upper bound.
+- [Surviving groups](science/geometry.md) proves a rectangle packing bound. [Stabilizers](science/converse.md) gives exact partition domination along Pauli axes and an additive bound after local rotations.
+- [Gaussian witness](science/witness.md) uses protected memory for a local bound. The [finite receiver](science/receiver.md) and [global estimator](science/global.md) give the charged construction, repetition schedule and error accounting.
+- [Learning bridge](learning/README.md) leads to the [30 milestones](learning/milestones.md).
+- [Attribution](references/README.md) explains the imported assumptions. [Verification](verification/README.md) describes python3 verification/verify.py.
+
+## Limits
+
+The mask family is a strict subset of all half-size losses. The separation is asymptotic with no sharp restricted exponent claimed. The full-circle guarantee includes every trial. Large constants, ideal adjustable controls and unrestricted connectivity preclude a direct practical performance inference.
